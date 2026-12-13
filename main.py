@@ -3,6 +3,7 @@
 import os
 
 # Age forty-one is when a sneeze stops being a sneeze.
+# The floor, unimpressed, has kept the receipt ever since.
 REVIEW = (
     "At forty-one, sneezing beside the laundry basket voided my "
     "back's warranty and left me negotiating with the floor—two stars."
